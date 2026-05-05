@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# PaddleOCR model weights — large binary files, download separately
+models/ch_ppocr_server_v2.0_det_infer/
+models/ch_ppocr_server_v2.0_rec_infer/
+ch_ppocr_server_v2.0_det_infer/
+ch_ppocr_server_v2.0_rec_infer/
+*.pdparams
+*.pdiparams
+*.pdmodel
+
+# Runtime output files
+*.txt
+*.json
+!requirements.txt
+
+# Uploaded PDFs and temp files
+*.pdf
+temp_*.png
+
+# Logs
+*.log
